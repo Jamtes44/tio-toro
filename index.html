@@ -1,0 +1,871 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tío Toro Burgerhouse — Tradicionalmente adictivas | Bogotá</title>
+  <meta name="description" content="Tío Toro Burgerhouse: hamburguesas artesanales con carne 100% de res y pan brioche artesanal en Bogotá. Tradicionalmente adictivas.">
+  <link rel="icon" href="img/longhorn.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D7261E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFDAD5',
+        'on-primary-container': '#410001',
+        'secondary': '#1B1F4B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E0E0FF',
+        'on-secondary-container': '#131643',
+        'surface': '#FAF6F0',
+        'on-surface': '#1B1F4B',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FEFCF9',
+        'surface-container': '#F4F0EA',
+        'surface-container-high': '#E6E2DC',
+        'on-surface-variant': '#484743',
+        'outline': '#797772',
+        'outline-variant': '#C9C6C0',
+        'dark-surface': '#1C1C18',
+        'on-dark-surface': '#FAF6F0',
+        'dark-navy': '#14162E',
+        'on-dark-navy': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Oswald"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"Oswald"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.75px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .menu-panel[hidden] { display: none !important; }
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header Fijo -->
+    <header class="sticky top-0 z-50 bg-surface-container-lowest border-b-2 border-secondary">
+      <!-- Franja bandera de Texas -->
+      <div class="grid grid-cols-2 h-1.5 w-full" aria-hidden="true">
+        <div class="bg-secondary"></div>
+        <div class="bg-primary"></div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-3 flex items-center justify-between gap-gutter-md">
+        <!-- Logo TIO TORO BURGERHOUSE -->
+        <a href="#inicio" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <!-- Toro Longhorn de la carta -->
+          <span class="block w-14 h-10 overflow-hidden shrink-0" aria-hidden="true"><img src="img/longhorn.png" alt="" class="block w-[78px] max-w-none -ml-[11px]"></span>
+          <div class="flex flex-col leading-none">
+            <span class="font-display text-title-lg uppercase tracking-wide text-primary">TIO TORO</span>
+            <span class="font-label text-label-sm uppercase tracking-widest text-secondary">BURGERHOUSE</span>
+          </div>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#carta" class="font-label text-label-lg uppercase text-secondary hover:text-primary transition-colors duration-state-change ease-state-change">Carta</a>
+          <a href="#combos" class="font-label text-label-lg uppercase text-secondary hover:text-primary transition-colors duration-state-change ease-state-change">Combos</a>
+          <a href="#nosotros" class="font-label text-label-lg uppercase text-secondary hover:text-primary transition-colors duration-state-change ease-state-change">Nosotros</a>
+          <a href="#contacto" class="font-label text-label-lg uppercase text-secondary hover:text-primary transition-colors duration-state-change ease-state-change">Contacto</a>
+        </nav>
+
+        <!-- Acciones Header -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="#contacto" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-2.5 bg-primary text-on-primary font-label text-label-lg uppercase rounded-sm border-2 border-primary hover:bg-secondary hover:border-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Pedir ahora</span>
+          </a>
+
+          <!-- COMPONENT: button-icon (Menú móvil) -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-11 h-11 bg-surface-container-lowest text-secondary border-2 border-secondary rounded-sm hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú Móvil desplegable -->
+      <nav id="mobile-nav" aria-label="Navegación móvil" class="hidden md:hidden border-t-2 border-secondary bg-surface-container-lowest px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="#carta" class="py-2 font-label text-label-lg uppercase text-secondary hover:text-primary border-b border-outline-variant">Carta</a>
+          <a href="#combos" class="py-2 font-label text-label-lg uppercase text-secondary hover:text-primary border-b border-outline-variant">Combos</a>
+          <a href="#nosotros" class="py-2 font-label text-label-lg uppercase text-secondary hover:text-primary border-b border-outline-variant">Nosotros</a>
+          <a href="#contacto" class="py-2 font-label text-label-lg uppercase text-secondary hover:text-primary">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Dividido -->
+      <section id="inicio" class="bg-surface border-b-2 border-secondary">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Columna izquierda -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+              <!-- Emblema Texas + Bogotá -->
+              <div class="inline-flex items-center gap-gutter-sm px-3 py-1 bg-secondary text-on-secondary rounded-sm">
+                <span class="material-symbols-outlined text-body-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Rancho Texano en Bogotá</span>
+              </div>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-secondary text-balance">Tradicionalmente adictivas</h1>
+
+              <!-- COMPONENT: typography-body -->
+              <div class="flex flex-col gap-gutter-sm max-w-prose">
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="title-md" class="font-body text-title-md text-primary text-pretty">Hamburguesas de verdad, hechas a mano.</p>
+                <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+                  Carne molida 100% de res, pan brioche artesanal y la salsa del Tío. Burgers con nombre de Texas, hechas en Bogotá.
+                </p>
+              </div>
+
+              <!-- Botones CTA -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <!-- COMPONENT: button-primary -->
+                <a href="#carta" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 bg-primary text-on-primary font-label text-label-lg uppercase rounded-sm border-2 border-primary hover:bg-secondary hover:border-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">Ver carta</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#contacto" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 bg-surface-container-lowest text-secondary font-label text-label-lg uppercase rounded-sm border-2 border-secondary hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">Pedir ahora</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Columna derecha: Foto vertical alta -->
+            <div class="lg:col-span-5">
+              <div class="bg-dark-surface border-2 border-secondary rounded-DEFAULT overflow-hidden">
+                <div class="grid grid-cols-3 h-2" aria-hidden="true">
+                  <div class="bg-secondary"></div>
+                  <div class="bg-surface-container-lowest"></div>
+                  <div class="bg-primary"></div>
+                </div>
+                <div class="aspect-[3/4] w-full overflow-hidden">
+                  <img src="img/DT0z4M6kQLx.jpg" alt="Hamburguesa artesanal de Tío Toro con tocineta y cheddar" class="w-full h-full object-cover">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Estrellas de la Casa -->
+      <section class="bg-surface-container border-b-2 border-secondary py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <!-- Encabezado de sección con franjas rojas y azules -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="h-2 w-10 bg-primary" aria-hidden="true"></div>
+              <div class="h-2 w-10 bg-secondary" aria-hidden="true"></div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-secondary">Las más pedidas</span>
+            </div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-secondary text-balance">
+              Estrellas del rancho
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Fullhouse -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col h-full bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT overflow-hidden">
+              <div class="bg-dark-surface aspect-[4/3] w-full overflow-hidden">
+                <img src="img/Df-fzsXltH8.jpg" alt="Hamburguesa Fullhouse de doble carne con cheddar derretido" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-md">
+                <header class="flex items-baseline justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-secondary">Fullhouse</h3>
+                  <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tabular-nums">$33.500</span>
+                </header>
+                <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                  250 g de carne rellena de mozzarella, cheddar, cebolla caramelizada, adicional carne 1/4 de libra, cheddar, doble tocineta, salsa del Tío y vegetales.
+                </p>
+              </div>
+            </article>
+
+            <!-- Tío Toro -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col h-full bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT overflow-hidden">
+              <div class="bg-dark-surface aspect-[4/3] w-full overflow-hidden">
+                <img src="img/DFYRrf7Jpdk.jpg" alt="Hamburguesas Tío Toro con tocineta, cheddar y papas" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-md">
+                <header class="flex items-baseline justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-secondary">Tío Toro</h3>
+                  <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tabular-nums">$27.500</span>
+                </header>
+                <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                  250 g de carne rellena de mozzarella, cheddar, doble tocineta, salsa del Tío y vegetales.
+                </p>
+              </div>
+            </article>
+
+            <!-- Laredo -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col h-full bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT overflow-hidden">
+              <div class="bg-dark-surface aspect-[4/3] w-full overflow-hidden">
+                <img src="img/DgLgqFCvutu.jpg" alt="Hamburguesa Laredo con piña parrillada y tocineta" class="w-full h-full object-cover object-[50%_72%]">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-md">
+                <header class="flex items-baseline justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-secondary">Laredo</h3>
+                  <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tabular-nums">$19.500</span>
+                </header>
+                <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                  Carne 1/4 de libra, cheddar, piña parrillada, tocineta, BBQ Old Style y vegetales. Para los amantes de la piña.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Carta con Pestañas -->
+      <section id="carta" class="bg-surface border-b-2 border-secondary py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <div class="h-2 w-10 bg-secondary" aria-hidden="true"></div>
+                <div class="h-2 w-10 bg-primary" aria-hidden="true"></div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-primary">Menú artesanal</span>
+              </div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-secondary">
+                Nuestra carta
+              </h2>
+            </div>
+
+            <!-- Botón Ver carta completa (enlace real Canva) -->
+            <!-- COMPONENT: button-with-icon -->
+            <a href="https://www.canva.com/design/DAETKN_Z2zg/oi4-ki_Y7c_P4qmPUksl0A/view" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 bg-secondary text-on-secondary font-label text-label-lg uppercase rounded-sm border-2 border-secondary hover:bg-primary hover:border-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 self-start md:self-auto">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant_menu</span>
+              <span data-design-text-token="label-lg">Ver carta completa</span>
+            </a>
+          </div>
+
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Categorías de la carta" class="flex flex-wrap gap-gutter-sm border-b-2 border-secondary pb-gutter-md mb-gutter-lg">
+              <button role="tab" id="tab-burgers" aria-selected="true" aria-controls="panel-burgers" tabindex="0" class="menu-tab px-gutter-lg py-2.5 bg-primary text-on-primary font-label text-label-lg uppercase rounded-sm border-2 border-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span data-design-text-token="label-lg">Burgers</span>
+              </button>
+              <button role="tab" id="tab-hotdogs" aria-selected="false" aria-controls="panel-hotdogs" tabindex="-1" class="menu-tab px-gutter-lg py-2.5 bg-surface-container-lowest text-secondary font-label text-label-lg uppercase rounded-sm border-2 border-secondary hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg">Hot Dogs</span>
+              </button>
+              <button role="tab" id="tab-papas" aria-selected="false" aria-controls="panel-papas" tabindex="-1" class="menu-tab px-gutter-lg py-2.5 bg-surface-container-lowest text-secondary font-label text-label-lg uppercase rounded-sm border-2 border-secondary hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg">Papas</span>
+              </button>
+              <button role="tab" id="tab-otros" aria-selected="false" aria-controls="panel-otros" tabindex="-1" class="menu-tab px-gutter-lg py-2.5 bg-surface-container-lowest text-secondary font-label text-label-lg uppercase rounded-sm border-2 border-secondary hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg">Otros</span>
+              </button>
+            </div>
+
+            <!-- Panel Burgers -->
+            <div role="tabpanel" id="panel-burgers" aria-labelledby="tab-burgers" tabindex="0" class="menu-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Clásica</h3>
+                  <p class="text-body-sm text-on-surface-variant">Carne 1/4 de libra, queso cheddar, salsa del Tío y vegetales frescos.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$15.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Juárez</h3>
+                  <p class="text-body-sm text-on-surface-variant">Carne 1/4 de libra, cheddar, guacamole, nachos, jalapeños, sour cream y vegetales.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$20.000</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Houston</h3>
+                  <p class="text-body-sm text-on-surface-variant">Carne 1/4 de libra, cheddar, jamón de cerdo, cebolla caramelizada y chicharrón.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$20.300</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">San Antonio</h3>
+                  <p class="text-body-sm text-on-surface-variant">Carne 1/4 de libra, cheddar, chimichurri, chorizo santarosano y huevo estrellado.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$20.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">El Paso</h3>
+                  <p class="text-body-sm text-on-surface-variant">Carne 1/4 de libra, mozzarella, mermelada de tocineta, onion rings y pepinillos.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$20.700</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">The Republic</h3>
+                  <p class="text-body-sm text-on-surface-variant">Carne 1/4 de libra, mozzarella, tocineta, champiñones con crema y cebolla crispy.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$21.200</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Monterrey</h3>
+                  <p class="text-body-sm text-on-surface-variant">Carne 1/4 de libra, queso monterey jack, queso gouda, queso paipa y pepinillos.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$22.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Dallas</h3>
+                  <p class="text-body-sm text-on-surface-variant">Doble carne 1/4 de libra, doble cheddar, chutney de mango, doble tocineta, salsa del Tío y vegetales.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$28.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Amarillo</h3>
+                  <p class="text-body-sm text-on-surface-variant">Pechuga apanada artesanalmente, BBQ Old Style y pepinillos.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$16.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Austin (vegetariana)</h3>
+                  <p class="text-body-sm text-on-surface-variant">Proteína de soya, queso cheddar, guacamole, cebolla crispy y vegetales.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$22.500</span>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="panel-hotdogs" aria-labelledby="tab-hotdogs" tabindex="0" hidden class="menu-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Clásico</h3>
+                  <p class="text-body-sm text-on-surface-variant">Pan brioche artesanal, salchicha americana, mozzarella, cebolla morada, salsa de piña, salsa del Tío y rayadura de papa.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$14.900</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">The Republic</h3>
+                  <p class="text-body-sm text-on-surface-variant">Salchicha americana, mozzarella, tocineta, cebolla, champiñones con crema y cebolla crispy.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$17.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Laredo</h3>
+                  <p class="text-body-sm text-on-surface-variant">Salchicha americana, cheddar, tocineta, piña parrillada, salsa del Tío, BBQ Old Style y rayadura de papa.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$17.900</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Sweet Texas</h3>
+                  <p class="text-body-sm text-on-surface-variant">Salchicha americana, cheddar, tocineta, maíz, chicharrón, salsa del Tío, BBQ Old Style y rayadura de papa.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$19.900</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Bluebonnet</h3>
+                  <p class="text-body-sm text-on-surface-variant">Salchicha americana, cheddar, tocineta, chutney de mango, salsa del Tío y cebolla crispy.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$20.400</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Tío Toro</h3>
+                  <p class="text-body-sm text-on-surface-variant">Doble salchicha americana, cheddar, tocineta, salsa de piña, salsa del Tío y rayadura de papa.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$23.900</span>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="panel-papas" aria-labelledby="tab-papas" tabindex="0" hidden class="menu-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Papa francesa</h3>
+                  <p class="text-body-sm text-on-surface-variant">La clásica para acompañar.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$5.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Onion rings x8</h3>
+                  <p class="text-body-sm text-on-surface-variant">Aros de cebolla apanados.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$9.800</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Papas Texanas</h3>
+                  <p class="text-body-sm text-on-surface-variant">Papa francesa, tocineta crocante y salsa cheddar.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$12.000</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Papas Tío Toro</h3>
+                  <p class="text-body-sm text-on-surface-variant">Papa francesa, chicharrones artesanales, salchicha americana, tocineta, salsa cheddar, salsa del Tío y huevo estrellado.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$22.800</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Papas Fullhouse</h3>
+                  <p class="text-body-sm text-on-surface-variant">Papa francesa, chicharrones, salchicha americana, tocineta, costillitas de cerdo, salsa cheddar, salsa del Tío y doble huevo.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$26.700</span>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="panel-otros" aria-labelledby="tab-otros" tabindex="0" hidden class="menu-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Chorizos Comanches</h3>
+                  <p class="text-body-sm text-on-surface-variant">Tres chorizos envueltos en tocineta acompañados con limón.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$13.800</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Chicharrones Wichita</h3>
+                  <p class="text-body-sm text-on-surface-variant">Chicharrones de cerdo con papitas en casco.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$15.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">Nachos Jalisco</h3>
+                  <p class="text-body-sm text-on-surface-variant">Tortilla chips con carne molida, salsa cheddar, sour cream, guacamole, tomate, cebolla y jalapeños.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$20.500</span>
+              </div>
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">BBQ Pork Ribs</h3>
+                  <p class="text-body-sm text-on-surface-variant">400 g de costillas de cerdo bañadas en salsa BBQ Old Style, con papa francesa o cascos de papa.</p>
+                </div>
+                <span class="font-headline text-title-lg text-primary tabular-nums shrink-0">$27.500</span>
+              </div>
+            </div>
+
+            <p class="mt-gutter-lg font-label text-label-lg uppercase text-primary">Agrega papas y bebida a tu burger por solo $8.500</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Combos -->
+      <section id="combos" class="bg-secondary text-on-secondary border-b-2 border-secondary py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="h-2 w-10 bg-primary" aria-hidden="true"></div>
+              <div class="h-2 w-10 bg-surface-container-lowest" aria-hidden="true"></div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-surface">Para no quedarse con hambre</span>
+            </div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-on-secondary">
+              Combos Tío Toro
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Combo Clásica -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col h-full justify-between bg-surface-container-lowest text-on-surface border-2 border-primary rounded-DEFAULT p-gutter-lg gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-secondary">Combo Clásica</h3>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">$19.990</span>
+                </div>
+              </header>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                Burger Clásica, papa francesa y té de la casa o limonada.
+              </p>
+              <footer>
+                <a href="#contacto" class="inline-flex w-full items-center justify-center px-gutter-md py-2.5 bg-primary text-on-primary font-label text-label-lg uppercase rounded-sm hover:bg-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Pedir combo</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Combo Dúo -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col h-full justify-between bg-surface-container-lowest text-on-surface border-2 border-primary rounded-DEFAULT p-gutter-lg gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-secondary">Combo Dúo</h3>
+                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">$44.900</span>
+                  <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant line-through tabular-nums">Antes $48.000</span>
+                </div>
+              </header>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                2 Burgers Clásicas, 2 papas francesas y 2 bebidas (gaseosa de vidrio, té de la casa o limonada).
+              </p>
+              <footer>
+                <a href="#contacto" class="inline-flex w-full items-center justify-center px-gutter-md py-2.5 bg-primary text-on-primary font-label text-label-lg uppercase rounded-sm hover:bg-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Pedir combo</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Combo Tío Toro -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col h-full justify-between bg-surface-container-lowest text-on-surface border-2 border-primary rounded-DEFAULT p-gutter-lg gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-secondary">Combo Tío Toro</h3>
+                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">$77.800</span>
+                  <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant line-through tabular-nums">Antes $88.800</span>
+                </div>
+              </header>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                2 burgers Tío Toro, 1 Papas Tío Toro y 2 bebidas (gaseosa de vidrio, té de la casa o limonada).
+              </p>
+              <footer>
+                <a href="#contacto" class="inline-flex w-full items-center justify-center px-gutter-md py-2.5 bg-primary text-on-primary font-label text-label-lg uppercase rounded-sm hover:bg-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Pedir combo</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Combo Fullhouse -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col h-full justify-between bg-surface-container-lowest text-on-surface border-2 border-primary rounded-DEFAULT p-gutter-lg gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-secondary">Combo Fullhouse</h3>
+                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">$95.700</span>
+                  <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant line-through tabular-nums">Antes $104.700</span>
+                </div>
+              </header>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                2 burgers Fullhouse, 1 Papas Fullhouse y 2 bebidas (gaseosa de vidrio, té de la casa o limonada).
+              </p>
+              <footer>
+                <a href="#contacto" class="inline-flex w-full items-center justify-center px-gutter-md py-2.5 bg-primary text-on-primary font-label text-label-lg uppercase rounded-sm hover:bg-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Pedir combo</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nosotros -->
+      <section id="nosotros" class="bg-surface border-b-2 border-secondary py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Imagen parrilla y salsa -->
+            <div class="lg:col-span-6">
+              <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT overflow-hidden p-gutter-lg">
+                <img src="img/longhorn.png" alt="Ilustración de un toro Texas Longhorn, imagen de la carta de Tío Toro" class="w-full h-auto">
+              </div>
+            </div>
+
+            <!-- Historia del rancho y la salsa del Tío -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <div class="h-2 w-10 bg-primary" aria-hidden="true"></div>
+                <div class="h-2 w-10 bg-secondary" aria-hidden="true"></div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-secondary">Nuestra historia</span>
+              </div>
+
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-secondary text-balance">
+                El rancho texano de Bogotá y la salsa del Tío
+              </h2>
+
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+                En Tío Toro Burgerhouse encuentras hamburguesas de verdad: hechas a mano, con carne molida 100% de res y pan brioche artesanal.
+              </p>
+
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Cada burger lleva el nombre de una ciudad de Texas, de Laredo a Dallas, y la salsa del Tío. En la carta también hay hot dogs, papas cargadas, nachos y BBQ Pork Ribs. Tradicionalmente adictivas.
+              </p>
+
+              <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm">
+                <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-md">
+                  <span class="font-headline text-title-lg uppercase text-primary block">100% Res</span>
+                  <span class="text-body-sm text-on-surface-variant">Carne molida de res, hecha a mano.</span>
+                </div>
+                <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-md">
+                  <span class="font-headline text-title-lg uppercase text-primary block">Pan Brioche</span>
+                  <span class="text-body-sm text-on-surface-variant">Pan artesanal en cada burger.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galería tipo grid de Instagram -->
+      <section class="bg-surface-container border-b-2 border-secondary py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <div class="h-2 w-10 bg-secondary" aria-hidden="true"></div>
+                <div class="h-2 w-10 bg-primary" aria-hidden="true"></div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-secondary">Directo de la parrilla</span>
+              </div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-secondary">
+                En Instagram somos @tiotoroburger
+              </h2>
+            </div>
+
+            <a href="https://www.instagram.com/tiotoroburger/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 bg-surface-container-lowest text-secondary font-label text-label-lg uppercase rounded-sm border-2 border-secondary hover:bg-primary hover:border-primary hover:text-on-primary transition-colors duration-state-change ease-state-change self-start md:self-auto">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="label-lg">Seguir a @tiotoroburger</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+            <!-- COMPONENT: card-interactive -->
+            <a href="https://www.instagram.com/tiotoroburger/reel/DUeALFCgTeF/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block bg-dark-surface border-2 border-secondary rounded-DEFAULT overflow-hidden hover:border-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="aspect-[4/5] w-full overflow-hidden">
+                <img src="img/DUeALFCgTeF.jpg" alt="El local de Tío Toro Burgerhouse con una burger servida en la mesa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+            </a>
+
+            <a href="https://www.instagram.com/tiotoroburger/reel/DaVaR5jOwEy/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block bg-dark-surface border-2 border-secondary rounded-DEFAULT overflow-hidden hover:border-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="aspect-[4/5] w-full overflow-hidden">
+                <img src="img/DaVaR5jOwEy.jpg" alt="Burger con tocineta y papas francesas de Tío Toro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+            </a>
+
+            <a href="https://www.instagram.com/tiotoroburger/reel/DcEb4LKTrhZ/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block bg-dark-surface border-2 border-secondary rounded-DEFAULT overflow-hidden hover:border-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="aspect-[4/5] w-full overflow-hidden">
+                <img src="img/DcEb4LKTrhZ.jpg" alt="Pan brioche artesanal de una burger Tío Toro, tradicionalmente adictivas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+            </a>
+
+            <a href="https://www.instagram.com/tiotoroburger/reel/DVL6eKPjZhU/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block bg-dark-surface border-2 border-secondary rounded-DEFAULT overflow-hidden hover:border-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="aspect-[4/5] w-full overflow-hidden">
+                <img src="img/DVL6eKPjZhU.jpg" alt="El nuevo hot dog de Tío Toro en pan artesanal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contacto (Marcadores editables) -->
+      <section id="contacto" class="bg-surface py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="h-2 w-10 bg-primary" aria-hidden="true"></div>
+              <div class="h-2 w-10 bg-secondary" aria-hidden="true"></div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-secondary">Visítanos o haz tu pedido</span>
+            </div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-secondary">
+              Contacto del rancho
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm text-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                <h3 class="font-headline text-title-lg uppercase text-secondary">Dirección</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">
+                [Dirección del local en Bogotá]
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm text-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                <h3 class="font-headline text-title-lg uppercase text-secondary">Horario</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">
+                [Horario de atención]
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest border-2 border-secondary rounded-DEFAULT p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-primary">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <h3 class="font-headline text-title-lg uppercase text-secondary">WhatsApp</h3>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  [Número de WhatsApp]
+                </p>
+              </div>
+              <a href="#contacto" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 bg-primary text-on-primary font-label text-label-lg uppercase rounded-sm hover:bg-secondary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Pedir por WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-navy text-on-dark-navy border-t-4 border-primary">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm bg-surface-container-lowest px-3 py-1.5 rounded-sm border-2 border-primary">
+          <span class="block w-12 h-9 overflow-hidden shrink-0" aria-hidden="true"><img src="img/longhorn.png" alt="" class="block w-[70px] max-w-none -ml-[10px]"></span>
+          <div class="flex flex-col leading-none">
+            <span class="font-display text-title-lg uppercase tracking-wide text-primary">TIO TORO</span>
+            <span class="font-label text-label-sm uppercase tracking-widest text-secondary">BURGERHOUSE</span>
+          </div>
+        </div>
+
+        <a href="https://www.instagram.com/tiotoroburger/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm font-label text-label-lg uppercase text-on-dark-navy hover:text-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+          <span>@tiotoroburger</span>
+        </a>
+
+        <p class="font-body text-body-sm text-surface-container-high text-center md:text-right">
+          © Tío Toro Burgerhouse. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Menú móvil
+      const menuBtn = document.getElementById('mobile-menu-toggle');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = !mobileNav.classList.contains('hidden');
+          mobileNav.classList.toggle('hidden', isOpen);
+          menuBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+        mobileNav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileNav.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Pestañas de la Carta
+      const tabs = Array.from(document.querySelectorAll('.menu-tab'));
+      const panels = Array.from(document.querySelectorAll('.menu-panel'));
+
+      function activateTab(selectedTab) {
+        tabs.forEach(function (tab) {
+          const isTarget = tab === selectedTab;
+          tab.setAttribute('aria-selected', String(isTarget));
+          tab.setAttribute('tabindex', isTarget ? '0' : '-1');
+          if (isTarget) {
+            tab.classList.remove('bg-surface-container-lowest', 'text-secondary', 'border-secondary', 'hover:bg-secondary', 'hover:text-on-secondary');
+            tab.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+          } else {
+            tab.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+            tab.classList.add('bg-surface-container-lowest', 'text-secondary', 'border-secondary', 'hover:bg-secondary', 'hover:text-on-secondary');
+          }
+        });
+
+        const controlsId = selectedTab.getAttribute('aria-controls');
+        panels.forEach(function (panel) {
+          if (panel.id === controlsId) {
+            panel.removeAttribute('hidden');
+          } else {
+            panel.setAttribute('hidden', '');
+          }
+        });
+      }
+
+      tabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () {
+          activateTab(tab);
+        });
+        tab.addEventListener('keydown', function (e) {
+          let nextIndex = null;
+          if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+          if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+          if (e.key === 'Home') nextIndex = 0;
+          if (e.key === 'End') nextIndex = tabs.length - 1;
+          if (nextIndex !== null) {
+            e.preventDefault();
+            tabs[nextIndex].focus();
+            activateTab(tabs[nextIndex]);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
