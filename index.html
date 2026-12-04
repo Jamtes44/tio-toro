@@ -39,9 +39,8 @@ a{color:inherit;text-decoration:none}
   padding:10px 10px 10px 22px;border-radius:14px;
   background:rgba(30,16,10,.46);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
   border:1px solid rgba(255,214,160,.12)}
-.marca{font:900 26px/1 var(--display);letter-spacing:.02em;color:var(--rojo);
-  text-shadow:0 0 0 #000}
-.marca small{display:block;font:600 9px/1 var(--texto);letter-spacing:.32em;color:var(--baldosa);margin-top:3px}
+.marca{display:block;line-height:0}
+.marca img{height:42px;width:auto}
 .nav ul{display:flex;gap:30px;list-style:none;font-size:15px;color:var(--tenue)}
 .nav ul a:hover{color:var(--baldosa)}
 .pedir{background:var(--rojo);color:#fff;font:600 15px/1 var(--texto);padding:13px 20px;border-radius:10px;white-space:nowrap}
@@ -150,7 +149,7 @@ footer a:hover{color:var(--baldosa)}
 @media (max-width:620px){
   body{font-size:16px}
   .nav{top:10px;width:calc(100% - 20px);padding:8px 8px 8px 16px}
-  .marca{font-size:22px}
+  .marca img{height:34px}
   .pedir{padding:12px 16px}
   .hero{--piso:68.5%;min-height:620px}
   .titulo{top:67%}
@@ -175,7 +174,7 @@ footer a:hover{color:var(--baldosa)}
 <body>
 
 <nav class="nav" aria-label="Principal">
-  <a href="#inicio" class="marca" aria-label="Tío Toro Burgerhouse, inicio">TIO TORO<small>BURGERHOUSE</small></a>
+  <a href="#inicio" class="marca"><img src="img/logo-tiotoro.png" alt="Tío Toro Burgerhouse" width="391" height="118"></a>
   <ul>
     <li><a href="#casa">La casa</a></li>
     <li><a href="#carta">Carta</a></li>
